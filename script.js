@@ -1,0 +1,1 @@
+function toggleMenu(){document.getElementById('nav').classList.toggle('open')}function sendMessage(e){e.preventDefault();document.getElementById('formmsg').textContent='Thanks! Your form is valid. Connect a form service to receive submissions.';return false;}
